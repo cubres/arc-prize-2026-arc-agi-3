@@ -1,6 +1,10 @@
 # arc-prize-2026-arc-agi-3
 ARC-AGI-3 interactive-agent experiments, reproducible notebook provenance and verified Kaggle progress for prvsiyan.
 
+## 8 November 2026: synthetic feedback-loop lesson
+
+Published [Version 29](https://www.kaggle.com/code/prvsiyan/arc-agi-3-stock-taaf-action7-shadow) in the existing public notebook identity. The added original lesson uses an invented grid to explain action → observation → revised plan. All 33 previous cells and notebook metadata were preserved; one markdown cell was added and focused checks passed. The run was still `RUNNING` at 18:05 local. The live notebook had 13 raw visible votes; this is not a medal-vote count, and no increase is claimed. The competition is closed, so no submission or score claim is attached to V29. [Full update and validation record](updates/2026-11-08-feedback-loop/README.md).
+
 ## Earlier experiments worth reading
 
 Existing public campaign notebook: [ARC-AGI-3 Stock TAAF Action7 Shadow](https://www.kaggle.com/code/prvsiyan/arc-agi-3-stock-taaf-action7-shadow). This stable identity was observed public in the retained 11 October snapshot; the guide makes no current run-status or score claim.
